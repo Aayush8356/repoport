@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Digital marketing platform campaign dashboard preview">
+  <defs>
+    <clipPath id="mk-win"><rect x="110" y="100" width="980" height="700" rx="14"/></clipPath>
+    <clipPath id="mk-main"><rect x="306" y="100" width="784" height="700"/></clipPath>
+  </defs>
+  <rect width="1200" height="800" fill="#C7F36B"/>
+  <g stroke="#15140F" stroke-opacity=".07">
+    <path d="M0 100H1200M0 200H1200M0 300H1200M0 400H1200M0 500H1200M0 600H1200M0 700H1200"/>
+    <path d="M100 0V800M200 0V800M300 0V800M400 0V800M500 0V800M600 0V800M700 0V800M800 0V800M900 0V800M1000 0V800M1100 0V800"/>
+  </g>
+  <rect x="126" y="116" width="980" height="700" rx="14" fill="#15140F"/>
+  <g clip-path="url(#mk-win)">
+    <rect x="110" y="100" width="980" height="700" fill="#F5F2EA"/>
+    <rect x="110" y="100" width="196" height="700" fill="#15140F"/>
+    <circle cx="151" cy="143" r="16" fill="#FF6B3D"/>
+    <path d="M144 147l7-9 7 9z" fill="#15140F"/>
+    <text x="178" y="150" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#F5F2EA">Reach</text>
+    <text x="136" y="204" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.6" fill="#8B887F">WORKSPACE</text>
+    <rect x="126" y="220" width="164" height="38" rx="7" fill="#2B2A24"/>
+    <rect x="142" y="232" width="14" height="14" rx="3" fill="#C7F36B"/>
+    <text x="168" y="244" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#F5F2EA">Overview</text>
+    <g fill="#8B887F">
+      <rect x="142" y="278" width="14" height="14" rx="3"/>
+      <rect x="142" y="316" width="14" height="14" rx="3"/>
+      <rect x="142" y="354" width="14" height="14" rx="3"/>
+      <rect x="142" y="392" width="14" height="14" rx="3"/>
+      <rect x="142" y="430" width="14" height="14" rx="3"/>
+    </g>
+    <g fill="#B9B5AA">
+      <rect x="168" y="281" width="82" height="8" rx="4"/>
+      <rect x="168" y="319" width="64" height="8" rx="4"/>
+      <rect x="168" y="357" width="92" height="8" rx="4"/>
+      <rect x="168" y="395" width="72" height="8" rx="4"/>
+      <rect x="168" y="433" width="86" height="8" rx="4"/>
+    </g>
+    <circle cx="154" cy="746" r="17" fill="#FFD76A"/>
+    <text x="154" y="751" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#15140F">AG</text>
+    <rect x="180" y="736" width="64" height="7" rx="3.5" fill="#F5F2EA"/>
+    <rect x="180" y="750" width="42" height="6" rx="3" fill="#77746B"/>
+
+    <g clip-path="url(#mk-main)">
+      <text x="330" y="154" font-family="Helvetica, Arial, sans-serif" font-size="27" font-weight="700" fill="#15140F" letter-spacing="-0.7">Campaign overview</text>
+      <text x="330" y="178" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#77746B">June 2026 · 6 active campaigns</text>
+      <rect x="918" y="128" width="144" height="40" rx="20" fill="#15140F"/>
+      <text x="990" y="153" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#C7F36B">+ New campaign</text>
+
+      <rect x="330" y="210" width="236" height="110" rx="12" fill="#15140F"/>
+      <text x="352" y="242" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#A7A399">Total reach</text>
+      <text x="352" y="288" font-family="Helvetica, Arial, sans-serif" font-size="37" font-weight="700" fill="#C7F36B" letter-spacing="-1.2">48.2K</text>
+      <rect x="494" y="264" width="54" height="24" rx="12" fill="#C7F36B" fill-opacity=".16"/>
+      <text x="521" y="280" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#C7F36B">+12.4%</text>
+
+      <rect x="582" y="210" width="232" height="110" rx="12" fill="#FFFFFF" stroke="#DDD8CC"/>
+      <text x="604" y="242" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#77746B">Qualified leads</text>
+      <text x="604" y="288" font-family="Helvetica, Arial, sans-serif" font-size="37" font-weight="700" fill="#15140F" letter-spacing="-1.2">1,284</text>
+      <circle cx="760" cy="268" r="19" fill="#F5F2EA"/>
+      <path d="M752 273l6-7 5 4 7-9" stroke="#15140F" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <rect x="830" y="210" width="232" height="110" rx="12" fill="#FFD76A"/>
+      <text x="852" y="242" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#655519">Conversion rate</text>
+      <text x="852" y="288" font-family="Helvetica, Arial, sans-serif" font-size="37" font-weight="700" fill="#15140F" letter-spacing="-1.2">6.8%</text>
+      <path d="M1002 290c10-16 20-8 30-26" stroke="#15140F" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <circle cx="1032" cy="264" r="4.5" fill="#15140F"/>
+
+      <rect x="330" y="342" width="466" height="398" rx="12" fill="#FFFFFF" stroke="#DDD8CC"/>
+      <text x="354" y="378" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#15140F">Leads by week</text>
+      <text x="354" y="398" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#77746B">Across all active campaigns</text>
+      <circle cx="654" cy="376" r="4.5" fill="#C7F36B"/>
+      <text x="665" y="380" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#77746B">This month</text>
+      <circle cx="736" cy="376" r="4.5" fill="#E7E2D6"/>
+      <text x="747" y="380" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#77746B">Last month</text>
+      <g stroke="#EEEAE0">
+        <path d="M354 452H772M354 510H772M354 568H772M354 626H772M354 684H772"/>
+      </g>
+      <g>
+        <rect x="372" y="566" width="30" height="122" rx="7" fill="#E7E2D6"/>
+        <rect x="372" y="524" width="30" height="164" rx="7" fill="#15140F"/>
+        <rect x="438" y="584" width="30" height="104" rx="7" fill="#E7E2D6"/>
+        <rect x="438" y="548" width="30" height="140" rx="7" fill="#15140F"/>
+        <rect x="504" y="544" width="30" height="144" rx="7" fill="#E7E2D6"/>
+        <rect x="504" y="494" width="30" height="194" rx="7" fill="#C7F36B"/>
+        <rect x="570" y="596" width="30" height="92" rx="7" fill="#E7E2D6"/>
+        <rect x="570" y="556" width="30" height="132" rx="7" fill="#15140F"/>
+        <rect x="636" y="532" width="30" height="156" rx="7" fill="#E7E2D6"/>
+        <rect x="636" y="470" width="30" height="218" rx="7" fill="#FF6B3D"/>
+        <rect x="702" y="572" width="30" height="116" rx="7" fill="#E7E2D6"/>
+        <rect x="702" y="520" width="30" height="168" rx="7" fill="#15140F"/>
+      </g>
+      <text x="387" y="714" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#77746B">W1</text>
+      <text x="453" y="714" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#77746B">W2</text>
+      <text x="519" y="714" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#77746B">W3</text>
+      <text x="585" y="714" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#77746B">W4</text>
+      <text x="651" y="714" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#15140F" font-weight="700">W5</text>
+      <text x="717" y="714" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#77746B">W6</text>
+      <rect x="622" y="438" width="62" height="30" rx="8" fill="#15140F"/>
+      <text x="653" y="458" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#F5F2EA">948</text>
+
+      <rect x="812" y="342" width="250" height="192" rx="12" fill="#FFFFFF" stroke="#DDD8CC"/>
+      <text x="834" y="376" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#15140F">Channel mix</text>
+      <circle cx="878" cy="462" r="42" fill="none" stroke="#EEEAE0" stroke-width="14"/>
+      <circle cx="878" cy="462" r="42" fill="none" stroke="#15140F" stroke-width="14" stroke-dasharray="124 264" transform="rotate(-90 878 462)" stroke-linecap="round"/>
+      <circle cx="878" cy="462" r="42" fill="none" stroke="#FF6B3D" stroke-width="14" stroke-dasharray="66 264" stroke-dashoffset="-132" transform="rotate(-90 878 462)" stroke-linecap="round"/>
+      <circle cx="878" cy="462" r="42" fill="none" stroke="#C7F36B" stroke-width="14" stroke-dasharray="42 264" stroke-dashoffset="-206" transform="rotate(-90 878 462)" stroke-linecap="round"/>
+      <text x="878" y="460" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#15140F">48%</text>
+      <text x="878" y="476" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#77746B">social</text>
+      <circle cx="956" cy="436" r="4.5" fill="#C7F36B"/>
+      <text x="968" y="440" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#55524A">Social 48%</text>
+      <circle cx="956" cy="462" r="4.5" fill="#FF6B3D"/>
+      <text x="968" y="466" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#55524A">Email 28%</text>
+      <circle cx="956" cy="488" r="4.5" fill="#15140F"/>
+      <text x="968" y="492" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#55524A">Search 24%</text>
+      <rect x="834" y="510" width="44" height="6" rx="3" fill="#EEEAE0"/>
+
+      <rect x="812" y="552" width="250" height="188" rx="12" fill="#15140F"/>
+      <text x="834" y="586" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.3" fill="#C7F36B">TOP CAMPAIGN</text>
+      <text x="834" y="620" font-family="Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#F5F2EA">Summer launch</text>
+      <text x="834" y="644" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#A7A399">18,400 reach · 64% to goal</text>
+      <rect x="834" y="666" width="206" height="8" rx="4" fill="#34322B"/>
+      <rect x="834" y="666" width="132" height="8" rx="4" fill="#FF6B3D"/>
+      <text x="834" y="706" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#F5F2EA">View campaign</text>
+      <path d="M1004 701h16m0 0-6-6m6 6-6 6" stroke="#C7F36B" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>

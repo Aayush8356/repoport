@@ -1,0 +1,12 @@
+import { chromium } from "playwright";
+const browser = await chromium.launch();
+const page = await browser.newPage({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true });
+await page.goto("http://localhost:3000", { waitUntil: "networkidle" });
+await page.evaluate(() => document.fonts.ready);
+await page.waitForTimeout(1200);
+await page.locator(".nav-toggle").click();
+await page.waitForTimeout(500);
+const metrics = await page.evaluate(() => ({ menu: document.querySelector(".mobile-menu")?.getBoundingClientRect().toJSON(), bodyOverflow: document.body.style.overflow }));
+console.log(metrics);
+await page.screenshot({ path: "screenshots/mobile-menu.png" });
+await browser.close();

@@ -1,0 +1,195 @@
+{
+  "meta": {
+    "name": "Aayush Gupta",
+    "role": "Frontend Developer",
+    "experience": "1.7 years",
+    "stackTag": "React & Next.js"
+  },
+  "hero": {
+    "eyebrow": "Frontend developer · React & Next.js",
+    "headline": "Good interfaces",
+    "headlineAccent": "feel inevitable.",
+    "summary": "I'm Aayush Gupta, a frontend developer with 1.7 years of experience turning product ideas into fast, thoughtful interfaces. I work in React, Next.js and TypeScript — close enough to the details to make them feel effortless.",
+    "availability": "Based in Bhopal, India · Working globally",
+    "resumeUrl": "/aayush_gupta_resume.pdf"
+  },
+  "work": {
+    "heading": "Selected work, made for the",
+    "headingAccent": "real world.",
+    "intro": "A few builds that show how I think — from the first rough idea to the small details that make an interface feel finished."
+  },
+  "about": {
+    "heading": "A frontend developer with a soft spot for the",
+    "headingAccent": "small details.",
+    "body": [
+      "I'm Aayush — a React.js developer in my first role at Wappnet Systems, with 1.7 years of experience shipping features that real people use every day.",
+      "That time has taught me that good frontend work is rarely just about writing components. It's asking the awkward question before a bug reaches production, noticing the 200ms delay nobody mentioned, and caring what an empty state says. I like being close to the product, not just the tickets.",
+      "Outside of work, I'm usually taking apart interfaces I admire, rebuilding them to see how they tick, or turning random ideas into small side projects."
+    ],
+    "portrait": "/portrait.svg",
+    "facts": [
+      {
+        "label": "Experience",
+        "value": "1.7 years"
+      },
+      {
+        "label": "Currently",
+        "value": "React.js Developer · Wappnet Systems"
+      },
+      {
+        "label": "Focus",
+        "value": "React, Next.js & TypeScript"
+      },
+      {
+        "label": "Working style",
+        "value": "Close to product, careful with details"
+      }
+    ],
+    "principles": [
+      {
+        "title": "Start with the user's next step",
+        "text": "Before reaching for a component, I ask what the person on the other side is trying to get done. Clear beats clever."
+      },
+      {
+        "title": "Build it so the next dev can change it",
+        "text": "Small components, honest names, types that explain themselves. Code is read far more often than it is written."
+      },
+      {
+        "title": "Sweat the last ten percent",
+        "text": "Focus states, loading skeletons, empty states, copy. That's usually where working turns into good."
+      }
+    ]
+  },
+  "experienceSection": {
+    "heading": "Real product experience, not just",
+    "headingAccent": "side projects.",
+    "intro": "My first role has been a proper frontend education: real users, real deadlines, code reviews and all."
+  },
+  "experience": [
+    {
+      "id": "exp-wappnet",
+      "role": "React.js Developer",
+      "company": "Wappnet Systems Pvt. Ltd.",
+      "period": "2025 — Present",
+      "location": "Bhopal, India",
+      "summary": "I build and maintain customer-facing web applications with React.js, Next.js, TypeScript and Tailwind CSS, working closely with designers and backend developers to take features from idea to production.",
+      "highlights": [
+        "Built a digital marketing platform and an online examination platform using Next.js and Tailwind CSS.",
+        "Developed responsive, pixel-perfect interfaces with React.js, Next.js, TypeScript and Tailwind CSS.",
+        "Built reusable components and reusable code to streamline development processes.",
+        "Collaborated with designers and backend developers to ship features on time."
+      ],
+      "stack": [
+        "React.js",
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "REST APIs",
+        "Git"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "id": "skill-core",
+      "title": "Core",
+      "items": [
+        "React.js",
+        "Next.js",
+        "TypeScript",
+        "JavaScript (ES6+)",
+        "HTML5",
+        "CSS3"
+      ]
+    },
+    {
+      "id": "skill-ui",
+      "title": "UI & styling",
+      "items": [
+        "Tailwind CSS",
+        "Responsive design",
+        "Reusable components",
+        "Accessibility (WCAG)",
+        "CSS animations"
+      ]
+    },
+    {
+      "id": "skill-tooling",
+      "title": "Tooling & workflow",
+      "items": [
+        "Git & GitHub",
+        "REST APIs",
+        "Web performance",
+        "Chrome DevTools",
+        "Vite",
+        "CI basics"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-digital-marketing",
+      "title": "Digital Marketing Platform",
+      "subtitle": "Campaign management web app",
+      "year": "2025",
+      "category": "Product · Marketing",
+      "summary": "A digital marketing platform for creating campaigns, managing content and tracking performance in one place. Built with Next.js and Tailwind CSS, with a focus on responsive layouts, reusable components and a clean, usable dashboard.",
+      "stack": [
+        "Next.js",
+        "Tailwind CSS",
+        "TypeScript"
+      ],
+      "coverImage": "/projects/marketing-platform.svg",
+      "accent": "#C7F36B",
+      "liveUrl": "",
+      "sourceUrl": ""
+    },
+    {
+      "id": "project-exam-platform",
+      "title": "Online Examination Platform",
+      "subtitle": "Assessment & testing web app",
+      "year": "2025",
+      "category": "Product · EdTech",
+      "summary": "An online examination platform that lets students take timed tests while administrators manage exams, questions and results. Built with Next.js and Tailwind CSS, with careful attention to clear states and distraction-free test-taking.",
+      "stack": [
+        "Next.js",
+        "Tailwind CSS",
+        "TypeScript"
+      ],
+      "coverImage": "/projects/exam-platform.svg",
+      "accent": "#3155F5",
+      "liveUrl": "",
+      "sourceUrl": ""
+    },
+    {
+      "id": "project-portfolio",
+      "title": "Portfolio Website",
+      "subtitle": "Personal site with admin panel",
+      "year": "2026",
+      "category": "Personal · Website",
+      "summary": "The site you're looking at: a responsive personal portfolio built with Next.js and TypeScript, plus a custom content studio that lets me update projects, copy and my résumé without touching code.",
+      "stack": [
+        "Next.js",
+        "TypeScript",
+        "CSS"
+      ],
+      "coverImage": "/projects/portfolio-website.svg",
+      "accent": "#FFD76A",
+      "liveUrl": "",
+      "sourceUrl": ""
+    }
+  ],
+  "contact": {
+    "heading": "Have an idea? Let's make it",
+    "headingAccent": "work.",
+    "body": "I'm always up for a good conversation — a role, a freelance project, or a tricky frontend problem you'd like to talk through. Drop a note and I'll get back to you within a day or two.",
+    "email": "guptaaayush537@gmail.com",
+    "socials": [
+      {
+        "id": "social-github",
+        "label": "GitHub",
+        "url": "https://github.com/Aayush8356"
+      }
+    ]
+  }
+}

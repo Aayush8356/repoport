@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Online examination platform test interface preview">
+  <defs>
+    <clipPath id="ex-win"><rect x="116" y="96" width="968" height="704" rx="14"/></clipPath>
+    <pattern id="ex-dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.3" fill="#F3F0E8" fill-opacity=".2"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="800" fill="#3155F5"/>
+  <rect width="1200" height="800" fill="url(#ex-dots)"/>
+  <circle cx="1090" cy="706" r="150" fill="#FFD76A"/>
+  <circle cx="88" cy="86" r="104" fill="#FF6B3D"/>
+  <text x="50" y="70" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="2.2" fill="#F3F0E8">EXAM PLATFORM / TEST ROOM</text>
+  <text x="1150" y="70" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="2.2" fill="#F3F0E8">SECTION A — APTITUDE</text>
+
+  <rect x="130" y="110" width="968" height="704" rx="14" fill="#15140F"/>
+  <g clip-path="url(#ex-win)">
+    <rect x="116" y="96" width="968" height="704" fill="#F5F2EA"/>
+
+    <rect x="116" y="96" width="968" height="70" fill="#FFFFFF"/>
+    <path d="M116 166H1084" stroke="#E2DDD1"/>
+    <rect x="142" y="120" width="28" height="28" rx="7" fill="#15140F"/>
+    <path d="M150 128h12M150 134h12M150 140h7" stroke="#C7F36B" stroke-width="2.2" stroke-linecap="round"/>
+    <text x="182" y="140" font-family="Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#15140F" letter-spacing="-0.4">Examly</text>
+    <rect x="838" y="116" width="112" height="38" rx="19" fill="#15140F"/>
+    <circle cx="860" cy="135" r="8" fill="none" stroke="#C7F36B" stroke-width="2"/>
+    <path d="M860 131v4l3 2" stroke="#C7F36B" stroke-width="2" stroke-linecap="round" fill="none"/>
+    <text x="876" y="140" font-family="Menlo, Monaco, monospace" font-size="13" font-weight="700" fill="#C7F36B">24:18</text>
+    <rect x="962" y="116" width="100" height="38" rx="19" fill="#FFD76A"/>
+    <text x="1012" y="140" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#15140F">Section A</text>
+
+    <text x="150" y="216" font-family="Menlo, Monaco, monospace" font-size="11" font-weight="700" letter-spacing="1.2" fill="#77746B">QUESTION 07 OF 20 · 1 MARK</text>
+    <text x="150" y="262" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="700" fill="#15140F" letter-spacing="-0.5">Which React Hook would you use to</text>
+    <text x="150" y="294" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="700" fill="#15140F" letter-spacing="-0.5">memoise an expensive calculation</text>
+    <text x="150" y="326" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="700" fill="#15140F" letter-spacing="-0.5">between renders?</text>
+
+    <rect x="150" y="362" width="472" height="58" rx="10" fill="#FFFFFF" stroke="#DDD8CC"/>
+    <circle cx="180" cy="391" r="14" fill="#F0ECE2"/>
+    <text x="180" y="396" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#55524A">A</text>
+    <text x="208" y="396" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#15140F">useEffect</text>
+
+    <rect x="150" y="432" width="472" height="58" rx="10" fill="#15140F"/>
+    <circle cx="180" cy="461" r="14" fill="#C7F36B"/>
+    <path d="M173 461l5 5 9-10" stroke="#15140F" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="208" y="466" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#F5F2EA">useMemo</text>
+    <text x="586" y="466" text-anchor="end" font-family="Menlo, Monaco, monospace" font-size="10" fill="#C7F36B">SELECTED</text>
+
+    <rect x="150" y="502" width="472" height="58" rx="10" fill="#FFFFFF" stroke="#DDD8CC"/>
+    <circle cx="180" cy="531" r="14" fill="#F0ECE2"/>
+    <text x="180" y="536" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#55524A">C</text>
+    <text x="208" y="536" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#15140F">useCallback</text>
+
+    <rect x="150" y="572" width="472" height="58" rx="10" fill="#FFFFFF" stroke="#DDD8CC"/>
+    <circle cx="180" cy="601" r="14" fill="#F0ECE2"/>
+    <text x="180" y="606" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#55524A">D</text>
+    <text x="208" y="606" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#15140F">useReducer</text>
+
+    <rect x="150" y="682" width="128" height="44" rx="22" fill="none" stroke="#15140F" stroke-width="1.5"/>
+    <text x="214" y="709" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#15140F">← Previous</text>
+    <rect x="290" y="682" width="150" height="44" rx="22" fill="#3155F5"/>
+    <text x="365" y="709" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#FFFFFF">Next question →</text>
+    <rect x="454" y="682" width="142" height="44" rx="22" fill="#FFD76A"/>
+    <text x="525" y="709" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#15140F">Mark for review</text>
+
+    <path d="M662 166V800" stroke="#E2DDD1"/>
+    <text x="690" y="212" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#15140F">Question palette</text>
+    <text x="690" y="232" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#77746B">20 questions · 30 minutes</text>
+
+    <g font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="middle">
+      <rect x="690" y="256" width="36" height="36" rx="8" fill="#C7F36B"/><text x="708" y="279" fill="#15140F">1</text>
+      <rect x="734" y="256" width="36" height="36" rx="8" fill="#C7F36B"/><text x="752" y="279" fill="#15140F">2</text>
+      <rect x="778" y="256" width="36" height="36" rx="8" fill="#C7F36B"/><text x="796" y="279" fill="#15140F">3</text>
+      <rect x="822" y="256" width="36" height="36" rx="8" fill="#FFD76A"/><text x="840" y="279" fill="#15140F">4</text>
+      <rect x="866" y="256" width="36" height="36" rx="8" fill="#C7F36B"/><text x="884" y="279" fill="#15140F">5</text>
+      <rect x="910" y="256" width="36" height="36" rx="8" fill="#EDE9DF" stroke="#DDD8CC"/><text x="928" y="279" fill="#55524A">6</text>
+      <rect x="954" y="256" width="36" height="36" rx="8" fill="#15140F"/><text x="972" y="279" fill="#C7F36B">7</text>
+      <rect x="998" y="256" width="36" height="36" rx="8" fill="#EDE9DF" stroke="#DDD8CC"/><text x="1016" y="279" fill="#55524A">8</text>
+
+      <rect x="690" y="302" width="36" height="36" rx="8" fill="#C7F36B"/><text x="708" y="325" fill="#15140F">9</text>
+      <rect x="734" y="302" width="36" height="36" rx="8" fill="#EDE9DF" stroke="#DDD8CC"/><text x="752" y="325" fill="#55524A">10</text>
+      <rect x="778" y="302" width="36" height="36" rx="8" fill="#EDE9DF" stroke="#DDD8CC"/><text x="796" y="325" fill="#55524A">11</text>
+      <rect x="822" y="302" width="36" height="36" rx="8" fill="#EDE9DF" stroke="#DDD8CC"/><text x="840" y="325" fill="#55524A">12</text>
+      <rect x="866" y="302" width="36" height="36" rx="8" fill="#FF6B3D"/><text x="884" y="325" fill="#15140F">13</text>
+      <rect x="910" y="302" width="36" height="36" rx="8" fill="#EDE9DF" stroke="#DDD8CC"/><text x="928" y="325" fill="#55524A">14</text>
+      <rect x="954" y="302" width="36" height="36" rx="8" fill="#EDE9DF" stroke="#DDD8CC"/><text x="972" y="325" fill="#55524A">15</text>
+      <rect x="998" y="302" width="36" height="36" rx="8" fill="#EDE9DF" stroke="#DDD8CC"/><text x="1016" y="325" fill="#55524A">16</text>
+
+      <rect x="690" y="348" width="36" height="36" rx="8" fill="#EDE9DF" stroke="#DDD8CC"/><text x="708" y="371" fill="#55524A">17</text>
+      <rect x="734" y="348" width="36" height="36" rx="8" fill="#EDE9DF" stroke="#DDD8CC"/><text x="752" y="371" fill="#55524A">18</text>
+      <rect x="778" y="348" width="36" height="36" rx="8" fill="#EDE9DF" stroke="#DDD8CC"/><text x="796" y="371" fill="#55524A">19</text>
+      <rect x="822" y="348" width="36" height="36" rx="8" fill="#EDE9DF" stroke="#DDD8CC"/><text x="840" y="371" fill="#55524A">20</text>
+    </g>
+
+    <g font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#55524A">
+      <rect x="690" y="412" width="12" height="12" rx="3" fill="#C7F36B"/><text x="710" y="422">Answered</text>
+      <rect x="790" y="412" width="12" height="12" rx="3" fill="#FF6B3D"/><text x="810" y="422">Review</text>
+      <rect x="872" y="412" width="12" height="12" rx="3" fill="#EDE9DF" stroke="#DDD8CC"/><text x="892" y="422">Not visited</text>
+    </g>
+
+    <rect x="690" y="454" width="344" height="132" rx="12" fill="#15140F"/>
+    <circle cx="724" cy="494" r="18" fill="#3155F5"/>
+    <text x="724" y="499" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">AG</text>
+    <text x="754" y="490" font-family="Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#F5F2EA">Aayush Gupta</text>
+    <text x="754" y="508" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#A7A399">Candidate ID · EX-2048</text>
+    <path d="M710 528H1014" stroke="#34322B"/>
+    <text x="710" y="554" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#A7A399">Time remaining</text>
+    <text x="1014" y="554" text-anchor="end" font-family="Menlo, Monaco, monospace" font-size="12" font-weight="700" fill="#C7F36B">24:18</text>
+    <text x="710" y="572" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#A7A399">Auto-submits when the timer ends</text>
+
+    <rect x="690" y="608" width="344" height="48" rx="24" fill="#FF6B3D"/>
+    <text x="862" y="638" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#15140F">Submit test</text>
+    <text x="862" y="690" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#77746B">You can review answers before submitting.</text>
+    <text x="862" y="710" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#77746B">Progress saves automatically.</text>
+  </g>
+</svg>

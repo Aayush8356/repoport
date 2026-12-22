@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Portfolio website with admin content studio preview">
+  <defs>
+    <clipPath id="pw-win"><rect x="96" y="92" width="760" height="610" rx="14"/></clipPath>
+  </defs>
+  <rect width="1200" height="800" fill="#FFD76A"/>
+  <g stroke="#15140F" stroke-opacity=".1">
+    <path d="M0 100H1200M0 200H1200M0 300H1200M0 400H1200M0 500H1200M0 600H1200M0 700H1200"/>
+    <path d="M100 0V1200M200 0V1200M300 0V1200M400 0V1200M500 0V1200M600 0V1200M700 0V1200M800 0V1200M900 0V1200M1000 0V1200M1100 0V1200"/>
+  </g>
+  <circle cx="1068" cy="128" r="126" fill="#FF5A24"/>
+
+  <rect x="110" y="106" width="760" height="610" rx="14" fill="#15140F"/>
+  <g clip-path="url(#pw-win)">
+    <rect x="96" y="92" width="760" height="610" fill="#F3F0E8"/>
+    <circle cx="122" cy="114" r="4.5" fill="#FF5A24"/>
+    <circle cx="138" cy="114" r="4.5" fill="#FFD76A"/>
+    <circle cx="154" cy="114" r="4.5" fill="#C7F36B"/>
+    <rect x="180" y="104" width="200" height="20" rx="10" fill="#E7E2D6"/>
+    <text x="290" y="118" text-anchor="middle" font-family="Menlo, Monaco, monospace" font-size="9" fill="#77746B">aayushgupta.dev</text>
+    <path d="M96 136H856" stroke="#DAD4C8"/>
+
+    <rect x="126" y="160" width="26" height="26" rx="4" fill="#15140F"/>
+    <path d="M139 165v16M132 169l14 8M146 169l-14 8" stroke="#C7F36B" stroke-width="2.4" stroke-linecap="round"/>
+    <text x="162" y="172" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#15140F">Aayush Gupta</text>
+    <text x="162" y="184" font-family="Helvetica, Arial, sans-serif" font-size="7.5" font-weight="700" letter-spacing="1" fill="#77746B">FRONTEND DEVELOPER</text>
+    <text x="504" y="177" font-family="Helvetica, Arial, sans-serif" font-size="9" font-weight="600" fill="#15140F">WORK</text>
+    <text x="548" y="177" font-family="Helvetica, Arial, sans-serif" font-size="9" font-weight="600" fill="#15140F">ABOUT</text>
+    <text x="596" y="177" font-family="Helvetica, Arial, sans-serif" font-size="9" font-weight="600" fill="#15140F">CONTACT</text>
+    <rect x="668" y="158" width="92" height="28" rx="3" fill="none" stroke="#15140F" stroke-width="1.2"/>
+    <text x="714" y="176" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="8.5" font-weight="600" fill="#15140F">RÉSUMÉ ↗</text>
+    <path d="M126 206H830" stroke="#DAD4C8"/>
+
+    <text x="126" y="260" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.4" fill="#FF5A24">● FRONTEND DEVELOPER · REACT &amp; NEXT.JS</text>
+    <text x="122" y="332" font-family="Helvetica, Arial, sans-serif" font-size="57" font-weight="700" letter-spacing="-3" fill="#15140F">Good interfaces</text>
+    <text x="122" y="398" font-family="Georgia, 'Times New Roman', serif" font-size="62" font-style="italic" letter-spacing="-2" fill="#15140F">feel inevitable.</text>
+    <text x="126" y="440" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#59554A">I turn product ideas into fast, thoughtful interfaces</text>
+    <text x="126" y="460" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#59554A">with React, Next.js and TypeScript.</text>
+    <rect x="126" y="486" width="150" height="38" rx="2" fill="#15140F"/>
+    <text x="201" y="510" text-anchor="middle" font-family="Menlo, Monaco, monospace" font-size="9" font-weight="700" fill="#F3F0E8">SEE SELECTED WORK ↓</text>
+    <rect x="288" y="486" width="136" height="38" rx="2" fill="none" stroke="#15140F" stroke-width="1.2"/>
+    <text x="356" y="510" text-anchor="middle" font-family="Menlo, Monaco, monospace" font-size="9" font-weight="700" fill="#15140F">PREVIEW RÉSUMÉ</text>
+
+    <rect x="590" y="242" width="218" height="288" rx="3" fill="#15140F"/>
+    <rect x="610" y="264" width="58" height="12" rx="6" fill="#FF5A24"/>
+    <text x="636" y="280" font-family="Helvetica, Arial, sans-serif" font-size="37" font-weight="700" fill="#F3F0E8" letter-spacing="-2">A</text>
+    <text x="654" y="280" font-family="Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#F3F0E8" letter-spacing="-2">a</text>
+    <circle cx="742" cy="332" r="38" fill="#FF5A24"/>
+    <path d="M742 314v36M726 323l32 18M758 323l-32 18" stroke="#15140F" stroke-width="4" stroke-linecap="round"/>
+    <path d="M610 420H788" stroke="#3B3932"/>
+    <text x="610" y="442" font-family="Helvetica, Arial, sans-serif" font-size="8" font-weight="700" letter-spacing="1.2" fill="#8B8578">ROLE</text>
+    <text x="610" y="462" font-family="Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#F3F0E8">Frontend Developer</text>
+    <text x="700" y="442" font-family="Helvetica, Arial, sans-serif" font-size="8" font-weight="700" letter-spacing="1.2" fill="#8B8578">EXPERIENCE</text>
+    <text x="700" y="462" font-family="Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#F3F0E8">1.7 years</text>
+
+    <rect x="96" y="592" width="760" height="110" fill="#FF5A24"/>
+    <text x="126" y="636" font-family="Menlo, Monaco, monospace" font-size="10" font-weight="700" letter-spacing="1.2" fill="#15140F">01 — SELECTED WORK</text>
+    <text x="126" y="672" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="-0.8" fill="#15140F">Selected work, made for the</text>
+    <text x="462" y="672" font-family="Georgia, 'Times New Roman', serif" font-size="27" font-style="italic" fill="#15140F">real world.</text>
+  </g>
+  <rect x="110" y="106" width="760" height="610" rx="14" fill="none" stroke="#15140F" stroke-width="2"/>
+
+  <g transform="rotate(4 972 370)">
+    <rect x="806" y="250" width="332" height="420" rx="10" fill="#15140F"/>
+    <rect x="792" y="236" width="332" height="420" rx="10" fill="#FBF9F3" stroke="#15140F" stroke-width="1.5"/>
+    <rect x="792" y="236" width="332" height="52" rx="10" fill="#15140F"/>
+    <path d="M792 278H1124V288H792Z" fill="#15140F"/>
+    <path d="M814 254v16M807 258l14 8M821 258l-14 8" stroke="#C7F36B" stroke-width="2.2" stroke-linecap="round"/>
+    <text x="834" y="267" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#F3F0E8">Content studio</text>
+    <circle cx="1098" cy="262" r="5" fill="#2F9E55"/>
+
+    <text x="816" y="326" font-family="Menlo, Monaco, monospace" font-size="8.5" font-weight="700" letter-spacing="1" fill="#DD4413">PROFILE &amp; HERO</text>
+    <text x="816" y="352" font-family="Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#15140F" letter-spacing="-0.4">Edit your portfolio</text>
+    <text x="816" y="372" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#59554A">Change content. Hit save. It&apos;s live.</text>
+
+    <text x="816" y="408" font-family="Menlo, Monaco, monospace" font-size="8" font-weight="700" letter-spacing="0.8" fill="#59554A">HEADLINE — LINE ONE</text>
+    <rect x="816" y="418" width="284" height="38" rx="3" fill="#FFFFFF" stroke="#15140F" stroke-width="1.2"/>
+    <text x="830" y="442" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#15140F">Good interfaces</text>
+    <text x="816" y="482" font-family="Menlo, Monaco, monospace" font-size="8" font-weight="700" letter-spacing="0.8" fill="#59554A">PROJECTS</text>
+    <rect x="816" y="492" width="284" height="36" rx="3" fill="#FFFFFF" stroke="#D5CFC2"/>
+    <text x="830" y="514" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#15140F">Digital Marketing Platform</text>
+    <path d="M1072 506l8 8m0 0v-6m0 6h-6" stroke="#59554A" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+    <rect x="816" y="534" width="284" height="36" rx="3" fill="#FFFFFF" stroke="#D5CFC2"/>
+    <text x="830" y="556" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#15140F">Online Examination Platform</text>
+    <path d="M1072 548l8 8m0 0v-6m0 6h-6" stroke="#59554A" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+    <rect x="816" y="590" width="284" height="38" rx="2" fill="#15140F"/>
+    <text x="958" y="614" text-anchor="middle" font-family="Menlo, Monaco, monospace" font-size="9" font-weight="700" fill="#F3F0E8">SAVE CHANGES</text>
+  </g>
+
+  <text x="56" y="768" font-family="Menlo, Monaco, monospace" font-size="11" font-weight="700" letter-spacing="1.8" fill="#15140F">PERSONAL PORTFOLIO / NEXT.JS + CUSTOM ADMIN</text>
+</svg>
