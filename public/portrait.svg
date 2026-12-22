@@ -9,7 +9,7 @@
     <path d="M44 66V44H66M834 44H856V66M856 1059V1081H834M66 1081H44V1059"/>
   </g>
   <text x="44" y="108" font-family="Menlo, Monaco, monospace" font-size="17" font-weight="700" letter-spacing="2" fill="#15140F">PORTRAIT — 001</text>
-  <text x="856" y="108" text-anchor="end" font-family="Menlo, Monaco, monospace" font-size="17" font-weight="700" letter-spacing="2" fill="#15140F">FRONTEND ENGINEER</text>
+  <text x="856" y="108" text-anchor="end" font-family="Menlo, Monaco, monospace" font-size="17" font-weight="700" letter-spacing="2" fill="#15140F">FRONTEND DEVELOPER</text>
   <text x="450" y="880" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="770" fill="#15140F" letter-spacing="-40">A</text>
   <g transform="translate(560 570) rotate(8)">
     <rect x="0" y="0" width="270" height="172" fill="#15140F"/>
@@ -21,5 +21,5 @@
   </g>
   <rect x="44" y="992" width="812" height="1" fill="#15140F"/>
   <text x="44" y="1040" font-family="Helvetica, Arial, sans-serif" font-size="27" font-weight="700" letter-spacing="-0.5" fill="#15140F">React · Next.js · TypeScript</text>
-  <text x="856" y="1040" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-style="italic" fill="#15140F">1.5+ years</text>
+  <text x="856" y="1040" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-style="italic" fill="#15140F">1.7 years</text>
 </svg>

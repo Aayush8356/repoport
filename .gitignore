@@ -8,3 +8,5 @@ next-env.d.ts
 screenshots
 playwright-report
 test-results
+
+dev.log
